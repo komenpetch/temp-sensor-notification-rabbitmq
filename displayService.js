@@ -42,6 +42,11 @@ amqp.connect(RABBITMQ_URI, (error0, connection) => {
       channel.consume(q.queue, (msg) => {
         if (msg !== null) {
           const data = JSON.parse(msg.content.toString());
+
+          // Alert for high temperature for Optional
+          // if (data.temperature > 40) {
+          //  console.log('⚠️ HIGH TEMPERATURE ALERT!');
+          // }
           
           // Display temperature with formatting
           console.log(`🌡️TEMPERATURE DISPLAY`);
