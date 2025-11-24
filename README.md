@@ -1,6 +1,7 @@
 # Temperature Sensor Notification System
 
 A publish/subscribe messaging system using RabbitMQ for temperature sensor notifications.
+
 This is an Assignment for the Software Architecture & Design Class
 
 ## Architecture
