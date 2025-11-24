@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# RabbitMQ data
+rabbit_data/
+
+# Log files
+*.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
